@@ -1,0 +1,126 @@
+[
+  {"category":"Non-Veg Starters","items":[
+    ["Chicken Maggi",115,false,"Hot, spicy Maggi tossed with juicy chicken and fresh vegetables."],
+    ["Chicken Momos (6 Pcs)",145,false,"Steamed chicken dumplings served with signature dip."],
+    ["Chicken Nachos",225,false,"Crispy nachos with chicken, melted cheese, corn, jalapeños and salsa."],
+    ["Chicken Popcorn Fries",225,false,"Crispy chicken popcorn tossed with hot, seasoned fries."],
+    ["Chicken Popcorn",235,false,"Bite-sized, crispy golden chicken."],
+    ["Chicken Loaded Fries",245,false,"Golden fries loaded with chicken, melted cheese and peri-peri drizzle."],
+    ["Chicken Wings",205,false,"Crispy wings tossed in your choice of flavour.",[["4 Pcs",0],["6 Pcs",60]]],
+    ["Chicken Strips",235,false,"Crunchy chicken strips.",[["4 Pcs",0],["6 Pcs",60]]]
+  ]},
+  {"category":"Veg Starters","items":[
+    ["Veg Maggi",135,true,"Hot, masala-loaded noodles with fresh vegetables and bold spices."],
+    ["Veg Momos",125,true,"Soft vegetable dumplings served with spicy chutney."],
+    ["Salted Fries",165,true,"Crispy golden fries, lightly salted."],
+    ["Peri Peri Fries",175,true,"Crispy golden fries tossed in peri-peri seasoning."],
+    ["Onion Rings",175,true,"Crispy, golden-fried onion rings."],
+    ["Veg Nuggets",185,true,"Crispy vegetable bites with a soft inside."],
+    ["Veggie Nachos",195,true,"Crispy nachos with vegetables, melted cheese, jalapeños and salsa."],
+    ["Cheese Loaded Fries",195,true,"Fries smothered in gooey melted cheese."],
+    ["Cheese Corn Shots",125,true], ["Vegetable Cutlet",120,true], ["Samosa (Corn / Cheese & Corn)",125,true],
+    ["Spring Roll",150,true], ["Bread Spring Roll",150,true], ["Potato Cheese Shots",155,true]
+  ]},
+  {"category":"Non-Veg Burgers","items":[
+    ["Chicken Cheese Grilled Burger",165,false,"Mexican, Tandoori, Peri Peri, Korean or BBQ flavour.",[["Mexican",0],["Tandoori",0],["Peri Peri",0],["Korean",0],["BBQ",0]]],
+    ["OG Grilled Chicken Burger",175,false,"Mexican, Tandoori, Peri Peri, Korean or BBQ flavour.",[["Mexican",0],["Tandoori",0],["Peri Peri",0],["Korean",0],["BBQ",0]]],
+    ["Crunchy Chicken Burger",265,false,"Mexican, Tandoori, Peri Peri, Korean or BBQ flavour.",[["Mexican",0],["Tandoori",0],["Peri Peri",0],["Korean",0],["BBQ",0]]],
+    ["Chicken Smashburger",285,false], ["Chicken Boomburger",295,false], ["Butter Chicken Burger",265,false,"Served with fries."],
+    ["Smoked BBQ Chicken Burger",355,false,"Served with fries."], ["Spicy Chicken Steak Burger",365,false,"Served with fries."], ["One Bite Non-Veg Burger",260,false,"Served as a mini burger."]
+  ]},
+  {"category":"Veg Burgers","items":[
+    ["Cheese Grilled Burger",145,true,"Mexican, Tandoori, Peri Peri, Korean or BBQ flavour.",[["Mexican",0],["Tandoori",0],["Peri Peri",0],["Korean",0],["BBQ",0]]],
+    ["OG Grilled Burger",155,true,"Mexican, Tandoori, Peri Peri, Korean or BBQ flavour.",[["Mexican",0],["Tandoori",0],["Peri Peri",0],["Korean",0],["BBQ",0]]],
+    ["Veg Smash Burger",245,true], ["Veg Boom Burger",285,true], ["Smoked Garden Veggie Burger",275,true,"Served with fries."],
+    ["Paneer Makhni Burger",325,true,"Served with fries."], ["Spicy Paneer Burger",345,true,"Served with fries."],
+    ["One Bite Veg Burger",240,true,"Mexican, Peri Peri or Korean flavour.",[["Mexican",0],["Peri Peri",0],["Korean",0]]]
+  ]},
+  {"category":"Sandwiches","items":[
+    ["Crunchy Chicken Sandwich",255,false,"Crispy chicken fillet layered with fresh vegetables and creamy sauce."],
+    ["Grilled Chicken Sandwich",265,false,"Juicy grilled chicken with fresh vegetables and creamy sauce."],
+    ["Grilled Veg Sandwich",225,true,"Fresh vegetables and creamy sauce with cheese, grilled on soft toasted bread."],
+    ["Grilled Paneer Sandwich",245,true,"Grilled paneer with fresh vegetables, creamy sauce and cheese."]
+  ]},
+  {"category":"Pasta","items":[
+    ["White Sauce Chicken Pasta",185,false,"Creamy white sauce pasta with tender chicken and herbs."],
+    ["Red Sauce Chicken Pasta",185,false,"Tangy red sauce pasta with tender chicken and herbs."],
+    ["White Sauce Pasta",165,true,"Creamy white sauce pasta with fresh vegetables and herbs."],
+    ["Red Sauce Pasta",165,true,"Tangy red sauce pasta with fresh vegetables and herbs."]
+  ]},
+  {"category":"Pizza","items":[
+    ["Chicken Cheese Pizza",265,false,"Chicken, pizza sauce and melted cheese."], ["Roast Chicken Pizza",275,false,"Roast chicken, signature sauce and melted cheese."],
+    ["Chicken Mushroom Pizza",270,false,"Chicken, mushrooms, signature sauce and melted cheese."], ["Margherita Pizza",195,true,"Tomato sauce, mozzarella and basil."],
+    ["Cheese Corn Pizza",265,true,"Sweet corn and creamy mozzarella."], ["Loaded Veggie Pizza",275,true,"Fresh vegetables, zesty sauce and mozzarella."],
+    ["Wild Mushroom Pizza",265,true,"Wild mushrooms, mozzarella and aromatic herbs."], ["Smokey Paneer Pizza",275,true,"Smoky paneer, fresh veggies and melted cheese."]
+  ]},
+  {"category":"Rice Bowls","items":[
+    ["Veg Fried Rice",195,true,"Fragrant rice tossed with vegetables, spices and savoury sauces."],
+    ["Chicken Fried Rice",215,false,"Fluffy rice tossed with chicken, vegetables and aromatic spices."],
+    ["Rice With Chicken Popcorn",235,false,"Fluffy rice served with crispy chicken popcorn."],
+    ["Rice With Grilled Chicken",255,false,"Seasoned rice with grilled chicken and flavourful sauce."]
+  ]},
+  {"category":"Wraps","items":[
+    ["Korean Chicken Wraps",215,false,"Crispy chicken tossed in Korean sauce with fresh vegetables and creamy dressing."],
+    ["Tandoori Chicken Wraps",225,false,"Juicy tandoori chicken with fresh vegetables and creamy dressing."],
+    ["Peri Peri Chicken Wraps",235,false,"Spicy peri-peri chicken with fresh vegetables and creamy dressing."],
+    ["Crunchy Chicken Wraps",245,false,"Crispy chicken with fresh vegetables and creamy dressing."],
+    ["Korean Tofu Wraps",175,true,"Crispy tofu tossed in Korean sauce with vegetables and creamy dressing."],
+    ["Peri Peri Paneer Wraps",185,true,"Spicy peri-peri paneer with fresh vegetables and creamy dressing."],
+    ["Paneer Tikki Wraps",195,true,"Crispy paneer tikki with fresh vegetables and creamy dressing."]
+  ]},
+  {"category":"Salads","items":[
+    ["Grilled Chicken Salad",245,false,"Grilled chicken with fresh greens, olives and a light dressing."],
+    ["Pineapple Chicken Salad",195,false,"Chicken tossed with crisp veggies, sweet pineapple and dressing."],
+    ["Cottage Cheese Salad",165,true,"Cottage cheese with vibrant greens and vegetables."], ["Grilled Tofu Salad",225,true,"Grilled tofu with fresh greens and crisp vegetables."]
+  ]},
+  {"category":"Combos","items":[
+    ["Student Combo — Aloo Tikki Burger",235,true,"Aloo tikki burger with regular fries and any cooler."],
+    ["Student Combo — Chicken Tikki Burger",245,false,"Chicken tikki burger with regular fries and any cooler."],
+    ["Grilld Combo — OG Grilld Veg Beemer Burger",285,true,"With onion rings and any cooler."],
+    ["Grilld Combo — OG Grilld Chicken Beemer Burger",325,false,"With fries and any cooler."],
+    ["Crunchy Combo — Chicken Crunchy Burger",365,false,"Chicken crunchy burger with regular fries and any cooler."],
+    ["Crunchy Combo — Chicken Crunchy Burger + Wings",345,false,"Chicken crunchy burger, 2 wings and regular fries."]
+  ]},
+  {"category":"Omelettes","items":[
+    ["French Omelette",139,false,"Fluffy eggs with a soft, creamy centre, served with a slice of fresh bread."],
+    ["Mushroom Omelette",149,false,"Fluffy eggs with fresh mushrooms, onions and capsicum."]
+  ]},
+  {"category":"Garlic Breads","items":[
+    ["Chilli Garlic Bread",185,true,"Crispy bread with buttery chilli-garlic spread."], ["Cheese Garlic Bread",210,true,"Crispy bread with buttery garlic spread and melted cheese."],
+    ["Korean Bun",175,true,"Soft, fluffy bun with a savoury rich filling."]
+  ]},
+  {"category":"Desserts","items":[
+    ["Chocolate Donut",55,true], ["Vanilla Donut",55,true], ["Blueberry Dessert",95,true], ["Strawberry Dessert",95,true],
+    ["Tiramisu Dessert",135,true], ["Pineapple Dessert",95,true], ["Black Forest Dessert",95,true], ["Brownie with Ice Cream",135,true]
+  ]},
+  {"category":"Coolers","items":[
+    ["Mint Mojito",115,true], ["Pink Lemonade",115,true], ["Berry Fizz",115,true], ["Iced Cold Cricket",115,true],
+    ["Green Apple",115,true], ["Black Currant",115,true], ["Peach Ice Tea",115,true], ["Lemon Ice Tea",115,true],
+    ["Red Bull",195,true], ["Lime Juice",75,true], ["Coke (300 ML)",65,true], ["Sprite (300 ML)",65,true]
+  ]},
+  {"category":"Shakes","items":[
+    ["Choco Brownie Shake",215,true,"Chocolate brownie shake topped with whipped cream and chocolate drizzle."],
+    ["Oreo Shake",215,true,"Creamy Oreo shake topped with whipped cream and Oreo crumbs."],
+    ["Kitkat Shake",215,true,"Creamy shake topped with whipped cream and chocolate drizzle."],
+    ["Strawberry Shake",215,true,"Strawberry shake with whipped cream and strawberry drizzle."]
+  ]},
+  {"category":"Blends","items":[
+    ["Hot Lemon Tea",65,true], ["Hot Coffee",75,true], ["Hot Chocolate",155,true], ["Cold Coffee",175,true], ["Lime Soda",95,true], ["Mint Lemonade",105,true]
+  ]},
+  {"category":"Mocktails","items":[
+    ["Spicy Guava Mocktail",175,true,"Juicy guava blended with zesty lime, fresh mint and fizzy soda."],
+    ["Spicy Pineapple",195,true,"Pineapple, zesty spices and a hint of chilli."], ["Arizona Sunset",175,true,"Sweet orange, tangy citrus and fruity flavours."],
+    ["Green Apple Masala Fizz",175,true,"Green apple cooler with masala, zesty lemon and fizz."], ["Blue Lady",195,true,"Blue citrus cooler with zesty lemon and fruity flavours."]
+  ]},
+  {"category":"Boba Bubble Tea","items":[
+    ["Cold Coffee Boba Bubble Tea",165,true,"Creamy, chilled coffee blended to perfection with chewy boba pearls."],
+    ["Matcha Boba Bubble Tea",165,true,"Creamy matcha blended with smooth milk and chewy brown sugar boba pearls."],
+    ["Taro Boba Bubble Tea",165,true,"Creamy, smooth taro milk tea with chewy boba pearls."]
+  ]},
+  {"category":"Coffee","items":[
+    ["Espresso",69,true], ["Cappuccino",155,true], ["Americano",135,true], ["Cafe Latte",155,true], ["Cafe Mocha",175,true],
+    ["Vanilla Cappuccino",185,true], ["Vanilla Latte",169,true], ["Irish Cappuccino",185,true], ["Irish Latte",169,true],
+    ["Hazelnut Cappuccino",215,true], ["Hazelnut Latte",215,true], ["Spanish Latte",225,true]
+  ]},
+  {"category":"Extras","items":[["Water Bottle (500 ml)",15,true],["Cheese Slice",20,true],["Egg",20,true]]}
+]

@@ -1,0 +1,848 @@
+{
+  "Non-Veg Starters": {
+    "Chicken Maggi": {
+      "image_url": "/images/menu-items/non-veg-starters--chicken-maggi.jpg",
+      "image_title": "Double Egg Loaded Chicken Maggi",
+      "source_page": "https://www.swiggy.com/city/vizag/crave-cloud-kitchen-madhurawada-rest1255925",
+      "google_query": "Chicken Maggi Non-Veg Starters food photo"
+    },
+    "Chicken Momos (6 Pcs)": {
+      "image_url": "/images/menu-items/non-veg-starters--chicken-momos-6-pcs.jpg",
+      "image_title": "Steamed Chicken Momos with Chili Sauce",
+      "source_page": "https://www.tradeindia.com/products/chicken-momos-c10975066.html",
+      "google_query": "Chicken Momos (6 Pcs) Non-Veg Starters food photo"
+    },
+    "Chicken Nachos": {
+      "image_url": "/images/menu-items/non-veg-starters--chicken-nachos.jpg",
+      "image_title": "Grilled Chicken Nachos at Chinita Real Mexican Food",
+      "source_page": "https://www.tripadvisor.com/Restaurant_Review-g297628-d13280460-Reviews-Chinita_Real_Mexican_Food_Koramangala-Bengaluru_Bangalore_District_Karnataka.html",
+      "google_query": "Chicken Nachos Non-Veg Starters food photo"
+    },
+    "Chicken Popcorn Fries": {
+      "image_url": "/images/menu-items/non-veg-starters--chicken-popcorn-fries.jpg",
+      "image_title": "Popcorn Chicken and Fries Snack",
+      "source_page": "https://trippldee.com/city/Wayanad%20Rd%2C%20Vythiri%2C%20Kunnathidavaka%2C%20Kerala%20673576%2C%20India/hotel-Cafe%20De%20Castle-restaurant-1-Wayanad%20Rd%2C%20Vythiri%2C%20Kunnathidavaka%2C%20Kerala%20673576%2C%20India-Wayanad%20Rd%2C%20Vythiri%2C%20Kunnathidavaka%2C%20Kerala%20673576%2C%20India-restaurant/312",
+      "google_query": "Chicken Popcorn Fries Non-Veg Starters dish photo"
+    },
+    "Chicken Popcorn": {
+      "image_url": "/images/menu-items/non-veg-starters--chicken-popcorn.jpg",
+      "image_title": "Chicken Popcorn Snack",
+      "source_page": "https://www.swiggy.com/city/karaikudi/la-fresco-bharma-colony-ananda-nagar-rest458763",
+      "google_query": "Chicken Popcorn Non-Veg Starters food photo"
+    },
+    "Chicken Loaded Fries": {
+      "image_url": "/images/menu-items/non-veg-starters--chicken-loaded-fries.jpg",
+      "image_title": "Loaded Cheese Chicken Fries",
+      "source_page": "https://www.zomato.com/mumbai/bsf-burger-shakes-fries-ghatkopar-east",
+      "google_query": "Chicken Loaded Fries Non-Veg Starters food photo"
+    },
+    "Chicken Wings": {
+      "image_url": "/images/menu-items/non-veg-starters--chicken-wings.jpg",
+      "image_title": "Chicken Wings65 from Bob’s Bar",
+      "source_page": "https://www.swiggy.com/city/bangalore/bobs-bar-indiranagar-rest136111",
+      "google_query": "Chicken Wings Non-Veg Starters food photo"
+    },
+    "Chicken Strips": {
+      "image_url": "/images/menu-items/non-veg-starters--chicken-strips.jpg",
+      "image_title": "Crispy Chicken Strips Appetizer",
+      "source_page": "https://www.swiggy.com/restaurants/firestone-grill-kukatpally-hyderabad-814005/dineout/menu",
+      "google_query": "Chicken Strips Non-Veg Starters food photo"
+    }
+  },
+  "Veg Starters": {
+    "Veg Maggi": {
+      "image_url": "/images/menu-items/veg-starters--veg-maggi.jpg",
+      "image_title": "Vegetable Maggi Noodle Balls",
+      "source_page": "https://cookpad.com/in-bn/recipes/14650794",
+      "google_query": "Veg Maggi Veg Starters food photo"
+    },
+    "Veg Momos": {
+      "image_url": "/images/menu-items/veg-starters--veg-momos.webp",
+      "image_title": "Vegetable Momos with Red Chutney",
+      "source_page": "https://www.tarladalal.com/article/article-15-must-try-veg-starter-recipes-for-parties-19/",
+      "google_query": "Veg Momos Veg Starters food photo"
+    },
+    "Salted Fries": {
+      "image_url": "/images/menu-items/veg-starters--salted-fries.jpg",
+      "image_title": "Salted Fries from Pooja Cafe",
+      "source_page": "https://www.zomato.com/bhusawal/pokket-cafe-bhusawal-locality/order",
+      "google_query": "Salted Fries Veg Starters food photo"
+    },
+    "Peri Peri Fries": {
+      "image_url": "/images/menu-items/veg-starters--peri-peri-fries.jpg",
+      "image_title": "Spicy Peri-Peri Fries Delight",
+      "source_page": "https://www.swiggy.com/city/delhi/peri-peri-fries-dish-restaurants",
+      "google_query": "Peri Peri Fries Veg Starters food photo"
+    },
+    "Onion Rings": {
+      "image_url": "/images/menu-items/veg-starters--onion-rings.jpg",
+      "image_title": "Crispy Onion Rings with Ketchup",
+      "source_page": "https://www.happycow.net/reviews/veggie-master-birmingham-357864",
+      "google_query": "Onion Rings Veg Starters food photo"
+    },
+    "Veg Nuggets": {
+      "image_url": "/images/menu-items/veg-starters--veg-nuggets.jpg",
+      "image_title": "Homemade Veg Nuggets with Ketchup",
+      "source_page": "https://recipes.timesofindia.com/recipes/veg-nuggets/rs84291091.cms",
+      "google_query": "Veg Nuggets Veg Starters food photo"
+    },
+    "Veggie Nachos": {
+      "image_url": "/images/menu-items/veg-starters--veggie-nachos.jpg",
+      "image_title": "Loaded Vegetarian Nachos",
+      "source_page": "https://www.zomato.com/goa/veggie-vibes-1-varca",
+      "google_query": "Veggie Nachos Veg Starters food photo"
+    },
+    "Cheese Loaded Fries": {
+      "image_url": "/images/menu-items/veg-starters--cheese-loaded-fries.webp",
+      "image_title": "Loaded Cheese Fries",
+      "source_page": "https://rabtmenu.com/santorini-lounge",
+      "google_query": "Cheese Loaded Fries Veg Starters food photo"
+    },
+    "Cheese Corn Shots": {
+      "image_url": "/images/menu-items/veg-starters--cheese-corn-shots.jpg",
+      "image_title": "Fried Corn and Cheese Balls",
+      "source_page": "https://www.zomato.com/mumbai/rising-cafe-diner-charni-road",
+      "google_query": "Cheese Corn Shots Veg Starters food photo"
+    },
+    "Vegetable Cutlet": {
+      "image_url": "/images/menu-items/veg-starters--vegetable-cutlet.jpg",
+      "image_title": "Vegetable Cutlets with Chutney and Salad",
+      "source_page": "https://www.swiggy.com/city/mumbai/the-romeo-house-lal-baug-parel-rest885819",
+      "google_query": "Vegetable Cutlet Veg Starters food photo"
+    },
+    "Samosa (Corn / Cheese & Corn)": {
+      "image_url": "/images/menu-items/veg-starters--samosa-corn-cheese-corn.png",
+      "image_title": "Corn & Cheese Samosas Delight",
+      "source_page": "https://samosakadai.com/",
+      "google_query": "Samosa (Corn / Cheese & Corn) Veg Starters food photo"
+    },
+    "Spring Roll": {
+      "image_url": "/images/menu-items/veg-starters--spring-roll.jpg",
+      "image_title": "Crispy Spring Rolls Appetizer",
+      "source_page": "https://www.zomato.com/goa/ghaas-phoos-veg-kitchen-bar-benaulim",
+      "google_query": "Spring Roll Veg Starters food photo"
+    },
+    "Bread Spring Roll": {
+      "image_url": "/images/menu-items/veg-starters--bread-spring-roll.jpg",
+      "image_title": "Bread Veg Rolls with Tomato Ketchup",
+      "source_page": "https://www.livehindustan.com/lifestyle/recipe/story-make-tasty-bread-veg-roll-recipe-perfect-for-party-starters-9658746.html",
+      "google_query": "Bread Spring Roll Veg Starters food photo"
+    },
+    "Potato Cheese Shots": {
+      "image_url": "/images/menu-items/veg-starters--potato-cheese-shots.jpg",
+      "image_title": "Cafe-Style Potato Cheese Balls",
+      "source_page": "https://id.pinterest.com/pin/729864683359384790/",
+      "google_query": "Potato Cheese Shots Veg Starters dish photo"
+    }
+  },
+  "Non-Veg Burgers": {
+    "Chicken Cheese Grilled Burger": {
+      "image_url": "/images/menu-items/non-veg-burgers--chicken-cheese-grilled-burger.jpg",
+      "image_title": "Chicken Cheeseburger on Wooden Board",
+      "source_page": "https://www.swiggy.com/city/mumbai/39f-burger-bay-colaba-rest795379",
+      "google_query": "Chicken Cheese Grilled Burger Non-Veg Burgers food photo"
+    },
+    "OG Grilled Chicken Burger": {
+      "image_url": "/images/menu-items/non-veg-burgers--og-grilled-chicken-burger.jpg",
+      "image_title": "Grilled Chicken Burger Delight",
+      "source_page": "https://www.swiggy.com/city/bangalore/burger-studio-7th-cross-road-btm-layout-stage-2-rest723468",
+      "google_query": "OG Grilled Chicken Burger Non-Veg Burgers food photo"
+    },
+    "Crunchy Chicken Burger": {
+      "image_url": "/images/menu-items/non-veg-burgers--crunchy-chicken-burger.jpg",
+      "image_title": "Chicken Crunchy Burger from Simply South Cafe",
+      "source_page": "https://www.foodpanda.pk/restaurant/gnr0/fly-cafe-and-cuisine/reviews",
+      "google_query": "Crunchy Chicken Burger Non-Veg Burgers food photo"
+    },
+    "Chicken Smashburger": {
+      "image_url": "/images/menu-items/non-veg-burgers--chicken-smashburger.jpg",
+      "image_title": "King Chicken Smash Burger",
+      "source_page": "https://www.perilicious.in/",
+      "google_query": "Chicken Smashburger Non-Veg Burgers food photo"
+    },
+    "Chicken Boomburger": {
+      "image_url": "/images/menu-items/non-veg-burgers--chicken-boomburger.jpg",
+      "image_title": "Triple-Stacked Crispy Chicken Burger",
+      "source_page": "https://www.swiggy.com/city/central-goa/boom-fries-burgers-and-shakes-vidhyanagar-goa-sou-margao-rest397074",
+      "google_query": "Chicken Boomburger Non-Veg Burgers food photo"
+    },
+    "Butter Chicken Burger": {
+      "image_url": "/images/menu-items/non-veg-burgers--butter-chicken-burger.jpg",
+      "image_title": "Butter Chicken Burger Delight",
+      "source_page": "https://www.simplywholesomepantry.com.au/blogs/recipes/butter-chicken-burgers",
+      "google_query": "Butter Chicken Burger Non-Veg Burgers dish photo"
+    },
+    "Smoked BBQ Chicken Burger": {
+      "image_url": "/images/menu-items/non-veg-burgers--smoked-bbq-chicken-burger.png",
+      "image_title": "Smoked BBQ Chicken Burger from Biggies Burger",
+      "source_page": "https://www.swiggy.com/city/thiruvananthapuram/toi-and-moi-cafe-bistro-sasthamangalam-rest571432",
+      "google_query": "Smoked BBQ Chicken Burger Non-Veg Burgers food photo"
+    },
+    "Spicy Chicken Steak Burger": {
+      "image_url": "/images/menu-items/non-veg-burgers--spicy-chicken-steak-burger.png",
+      "image_title": "Chicken Steak Burger Delight",
+      "source_page": "https://www.favhiker.com/city/Pune-1773/items/chicken-steak-burger--100239",
+      "google_query": "Spicy Chicken Steak Burger Non-Veg Burgers food photo"
+    },
+    "One Bite Non-Veg Burger": {
+      "image_url": "/images/menu-items/non-veg-burgers--one-bite-non-veg-burger.jpg",
+      "image_title": "One Bite Burger Presentation",
+      "source_page": "https://www.swiggy.com/city/kolkata/drip-burgers-south-dum-dum-rest1305070",
+      "google_query": "One Bite Non-Veg Burger Non-Veg Burgers food photo"
+    }
+  },
+  "Veg Burgers": {
+    "Cheese Grilled Burger": {
+      "image_url": "/images/menu-items/veg-burgers--cheese-grilled-burger.jpg",
+      "image_title": "Veggie Cheeseburger with Caramelized Onions",
+      "source_page": "https://www.zomato.com/hyderabad/burger-and-shakes-hub-mallapur-secunderabad/order",
+      "google_query": "Cheese Grilled Burger Veg Burgers food photo"
+    },
+    "OG Grilled Burger": {
+      "image_url": "/images/menu-items/veg-burgers--og-grilled-burger.jpg",
+      "image_title": "Big Bomber Burger from Burgrill",
+      "source_page": "https://www.swiggy.com/city/chandigarh/burgrill-ogs-of-grilled-burger-zirakpur-rest1255694",
+      "google_query": "OG Grilled Burger Veg Burgers food photo"
+    },
+    "Veg Smash Burger": {
+      "image_url": "/images/menu-items/veg-burgers--veg-smash-burger.jpg",
+      "image_title": "Veggie Smash Burger Delight",
+      "source_page": "https://www.swiggy.com/city/vadodara/burger-smash-akota-rest992191",
+      "google_query": "Veg Smash Burger Veg Burgers food photo"
+    },
+    "Veg Boom Burger": {
+      "image_url": "/images/menu-items/veg-burgers--veg-boom-burger.png",
+      "image_title": "Boom Boom Vegetarian Burger",
+      "source_page": "https://boomboomburger.in/",
+      "google_query": "Veg Boom Burger Veg Burgers food photo"
+    },
+    "Smoked Garden Veggie Burger": {
+      "image_url": "/images/menu-items/veg-burgers--smoked-garden-veggie-burger.jpg",
+      "image_title": "Veggie Burger Combo",
+      "source_page": "https://wingboyz.ca/site/location/LC66fdc1f5164dg",
+      "google_query": "Smoked Garden Veggie Burger Veg Burgers food photo"
+    },
+    "Paneer Makhni Burger": {
+      "image_url": "/images/menu-items/veg-burgers--paneer-makhni-burger.jpg",
+      "image_title": "Zaikedaar Paneer Makhani Burger",
+      "source_page": "https://www.englishoven.com/recipe/zaikedaar-paneer-makhani-burger",
+      "google_query": "Paneer Makhni Burger Veg Burgers food photo"
+    },
+    "Spicy Paneer Burger": {
+      "image_url": "/images/menu-items/veg-burgers--spicy-paneer-burger.jpg",
+      "image_title": "Spicy Paneer Burger Delight",
+      "source_page": "https://www.swiggy.com/city/delhi/trendz-2-0-cafe-and-kitchen-nangloi-rest1350645",
+      "google_query": "Spicy Paneer Burger Veg Burgers food photo"
+    },
+    "One Bite Veg Burger": {
+      "image_url": "/images/menu-items/veg-burgers--one-bite-veg-burger.jpg",
+      "image_title": "JumboKing Veg Burger",
+      "source_page": "https://www.swiggy.com/city/mumbai/jumboking-burgers-chandulal-joshi-plaza-kalyan-rest412856",
+      "google_query": "One Bite Veg Burger Veg Burgers food photo"
+    }
+  },
+  "Sandwiches": {
+    "Crunchy Chicken Sandwich": {
+      "image_url": "/images/menu-items/sandwiches--crunchy-chicken-sandwich.jpg",
+      "image_title": "Homestyle Chicken Sandwich",
+      "source_page": "https://www.snapcalorie.com/nutrition/homestyle_chicken_sandwhich_nutrition.html",
+      "google_query": "Crunchy Chicken Sandwich Sandwiches food photo"
+    },
+    "Grilled Chicken Sandwich": {
+      "image_url": "/images/menu-items/sandwiches--grilled-chicken-sandwich.png",
+      "image_title": "Grilled Chicken Sandwich",
+      "source_page": "https://basicburger.com/order/basic-burger-lenfant-490-l-enfant-plz-sw-ste-806/item-bottle-water_c388a66f-52ee-4847-9447-2a42b4a465a9",
+      "google_query": "Grilled Chicken Sandwich Sandwiches food photo"
+    },
+    "Grilled Veg Sandwich": {
+      "image_url": "/images/menu-items/sandwiches--grilled-veg-sandwich.jpg",
+      "image_title": "Grilled Vegetable Sandwich Trio",
+      "source_page": "https://www.zomato.com/ncr/zumbo-smart-cafe-rohini-new-delhi",
+      "google_query": "Grilled Veg Sandwich Sandwiches food photo"
+    },
+    "Grilled Paneer Sandwich": {
+      "image_url": "/images/menu-items/sandwiches--grilled-paneer-sandwich.jpg",
+      "image_title": "Grilled Paneer Vegetable Sandwich",
+      "source_page": "https://www.swiggy.com/city/delhi/the-gym-diet-rohini-rest1265910",
+      "google_query": "Grilled Paneer Sandwich Sandwiches food photo"
+    }
+  },
+  "Pasta": {
+    "White Sauce Chicken Pasta": {
+      "image_url": "/images/menu-items/pasta--white-sauce-chicken-pasta.jpg",
+      "image_title": "Creamy White Sauce Penne Pasta",
+      "source_page": "https://www.zomato.com/bangalore/delivery/dish-white-sauce-pasta",
+      "google_query": "White Sauce Chicken Pasta Pasta food photo"
+    },
+    "Red Sauce Chicken Pasta": {
+      "image_url": "/images/menu-items/pasta--red-sauce-chicken-pasta.webp",
+      "image_title": "Penne Pasta Red Sauce Chicken",
+      "source_page": "https://catering.piast.com/collections/pasta",
+      "google_query": "Red Sauce Chicken Pasta Pasta dish photo"
+    },
+    "White Sauce Pasta": {
+      "image_url": "/images/menu-items/pasta--white-sauce-pasta.jpg",
+      "image_title": "Creamy White Sauce Penne Pasta",
+      "source_page": "https://mydukaan.io/pizzaburgerking9186/products/white-sauce-pasta",
+      "google_query": "White Sauce Pasta Pasta dish photo"
+    },
+    "Red Sauce Pasta": {
+      "image_url": "/images/menu-items/pasta--red-sauce-pasta.jpg",
+      "image_title": "Red Sauce Penne Pasta",
+      "source_page": "https://www.swiggy.com/city/kozhikode/copper-kitchen-beach-road-rest1072870",
+      "google_query": "Red Sauce Pasta Pasta food photo"
+    }
+  },
+  "Pizza": {
+    "Chicken Cheese Pizza": {
+      "image_url": "/images/menu-items/pizza--chicken-cheese-pizza.png",
+      "image_title": "Cheese and Chicken Pizza",
+      "source_page": "https://slicelife.com/restaurants/mi/dearborn-heights/48127/golden-edge-pizza/menu",
+      "google_query": "Chicken Cheese Pizza Pizza food photo"
+    },
+    "Roast Chicken Pizza": {
+      "image_url": "/images/menu-items/pizza--roast-chicken-pizza.jpg",
+      "image_title": "Chicken and Red Pepper Pizza",
+      "source_page": "https://www.pizzahut.ca/menu/sides",
+      "google_query": "Roast Chicken Pizza Pizza food photo"
+    },
+    "Chicken Mushroom Pizza": {
+      "image_url": "/images/menu-items/pizza--chicken-mushroom-pizza.jpg",
+      "image_title": "Chicken Mushroom Pizza Delight",
+      "source_page": "https://www.foodpanda.my/restaurant/y7nj/pizza-hut-delivery-vsq",
+      "google_query": "Chicken Mushroom Pizza Pizza food photo"
+    },
+    "Margherita Pizza": {
+      "image_url": "/images/menu-items/pizza--margherita-pizza.jpg",
+      "image_title": "Margherita Pizza from Poggio Trattoria",
+      "source_page": "https://order.toasttab.com/online/poggio/item-margherita-pizza_7cd62d2c-4cb4-4a1c-846b-48fc8555e5a2",
+      "google_query": "Margherita Pizza Pizza dish photo"
+    },
+    "Cheese Corn Pizza": {
+      "image_url": "/images/menu-items/pizza--cheese-corn-pizza.jpg",
+      "image_title": "Cheese and Corn Pizza Delight",
+      "source_page": "https://www.zomato.com/patan/puffizza-patan-locality/order",
+      "google_query": "Cheese Corn Pizza Pizza food photo"
+    },
+    "Loaded Veggie Pizza": {
+      "image_url": "/images/menu-items/pizza--loaded-veggie-pizza.jpg",
+      "image_title": "Veggie Pizza from Baby Bro’s Pizza & Wings",
+      "source_page": "https://www.toasttab.com/local/order/firehouse-pizza-company-santa-cruz-1314-ocean-street/item-arizona-rasberry-tea_c4b3c46c-f1fc-4b27-993f-8244a7bf53c5",
+      "google_query": "Loaded Veggie Pizza Pizza food photo"
+    },
+    "Wild Mushroom Pizza": {
+      "image_url": "/images/menu-items/pizza--wild-mushroom-pizza.jpg",
+      "image_title": "Mushroom Cheese Thin-Crust Pizza",
+      "source_page": "https://www.happycow.net/reviews/cheeseboard-pizza-berkeley-5868",
+      "google_query": "Wild Mushroom Pizza Pizza food photo"
+    },
+    "Smokey Paneer Pizza": {
+      "image_url": "/images/menu-items/pizza--smokey-paneer-pizza.jpg",
+      "image_title": "Pizza Hut Paneer Veg Pizza",
+      "source_page": "https://www.swiggy.com/city/delhi/pizza-hut-2nd-phase-ashok-vihar-rest53779",
+      "google_query": "Smokey Paneer Pizza Pizza food photo"
+    }
+  },
+  "Rice Bowls": {
+    "Veg Fried Rice": {
+      "image_url": "/images/menu-items/rice-bowls--veg-fried-rice.jpg",
+      "image_title": "Vegetable Fried Rice Delight",
+      "source_page": "https://www.zomato.com/lucknow/chinese-wok-aashiana/menu",
+      "google_query": "Veg Fried Rice Rice Bowls food photo"
+    },
+    "Chicken Fried Rice": {
+      "image_url": "/images/menu-items/rice-bowls--chicken-fried-rice.jpg",
+      "image_title": "Chicken Fried Rice Small Portion",
+      "source_page": "https://www.sayweee.com/en/product/Chicken-Fried-Rice-Small-Portion/2209054",
+      "google_query": "Chicken Fried Rice Rice Bowls food photo"
+    },
+    "Rice With Chicken Popcorn": {
+      "image_url": "/images/menu-items/rice-bowls--rice-with-chicken-popcorn.jpg",
+      "image_title": "Popcorn Chicken Rice Bowl",
+      "source_page": "https://www.foodpanda.ph/restaurant/iwz7/bean-there-brew-cafe",
+      "google_query": "Rice With Chicken Popcorn Rice Bowls food photo"
+    },
+    "Rice With Grilled Chicken": {
+      "image_url": "/images/menu-items/rice-bowls--rice-with-grilled-chicken.jpg",
+      "image_title": "Grilled Chicken and Basmati Rice Bowl",
+      "source_page": "https://www.rawpixel.com/image/12655287/grilled-chicken-rice-basmati-food-generated-image-rawpixel",
+      "google_query": "Rice With Grilled Chicken Rice Bowls food photo"
+    }
+  },
+  "Wraps": {
+    "Korean Chicken Wraps": {
+      "image_url": "/images/menu-items/wraps--korean-chicken-wraps.jpg",
+      "image_title": "Korean Crispy Chicken Wraps",
+      "source_page": "https://stepbystepmeals.com/recipes/korean-bbq-chicken-wrap",
+      "google_query": "Korean Chicken Wraps Wraps dish photo"
+    },
+    "Tandoori Chicken Wraps": {
+      "image_url": "/images/menu-items/wraps--tandoori-chicken-wraps.png",
+      "image_title": "Tandoori Chicken Wraps Without The Tandoor",
+      "source_page": "https://www.zomato.com/ncr/village-tandoori-narela-new-delhi",
+      "google_query": "Tandoori Chicken Wraps Wraps food photo"
+    },
+    "Peri Peri Chicken Wraps": {
+      "image_url": "/images/menu-items/wraps--peri-peri-chicken-wraps.jpg",
+      "image_title": "Peri‑Peri Chicken Wraps at Nando’s Finsbury Park",
+      "source_page": "https://www.ubereats.com/gb/store/flamers-piri-piri/6vQAn9XvSAOf5O2PT6Q3nw",
+      "google_query": "Peri Peri Chicken Wraps Wraps food photo"
+    },
+    "Crunchy Chicken Wraps": {
+      "image_url": "/images/menu-items/wraps--crunchy-chicken-wraps.jpg",
+      "image_title": "Crispy Chicken Tortilla Wraps",
+      "source_page": "https://www.snapcalorie.com/nutrition/fr/crispy_chicken_wrap_nutrition.html",
+      "google_query": "Crunchy Chicken Wraps Wraps food photo"
+    },
+    "Korean Tofu Wraps": {
+      "image_url": "/images/menu-items/wraps--korean-tofu-wraps.jpg",
+      "image_title": "Spicy Korean Tofu Wraps",
+      "source_page": "https://teresasrecipes.com/recipe/spicy-korean-tofu-wraps",
+      "google_query": "Korean Tofu Wraps Wraps food photo"
+    },
+    "Peri Peri Paneer Wraps": {
+      "image_url": "/images/menu-items/wraps--peri-peri-paneer-wraps.jpg",
+      "image_title": "Healthy Peri Peri Paneer Wraps",
+      "source_page": "https://in.pinterest.com/pin/healthy-peri-peri-paneer-wrap--669417932138319033/",
+      "google_query": "Peri Peri Paneer Wraps Wraps food photo"
+    },
+    "Paneer Tikki Wraps": {
+      "image_url": "/images/menu-items/wraps--paneer-tikki-wraps.jpg",
+      "image_title": "Paneer Tikka Wraps with Green Chutney",
+      "source_page": "https://www.swiggy.com/city/raipur/the-power-plant-by-flakies-moudhapara-civil-lines-rest1271131",
+      "google_query": "Paneer Tikki Wraps Wraps food photo"
+    }
+  },
+  "Salads": {
+    "Grilled Chicken Salad": {
+      "image_url": "/images/menu-items/salads--grilled-chicken-salad.webp",
+      "image_title": "Grilled Chicken Salad Delight",
+      "source_page": "https://skyrestaurant.com/",
+      "google_query": "Grilled Chicken Salad Salads food photo"
+    },
+    "Pineapple Chicken Salad": {
+      "image_url": "/images/menu-items/salads--pineapple-chicken-salad.jpg",
+      "image_title": "Tropical Pineapple Chicken Salad",
+      "source_page": "https://recipeomnibus.com/jasons-deli-pineapple-chicken-salad-recipe/",
+      "google_query": "Pineapple Chicken Salad Salads food photo"
+    },
+    "Cottage Cheese Salad": {
+      "image_url": "/images/menu-items/salads--cottage-cheese-salad.jpg",
+      "image_title": "Cottage Cheese Farm Salad",
+      "source_page": "https://lizscookingblog.blogspot.com/2010/09/cottage-cheese-farm-salad.html",
+      "google_query": "Cottage Cheese Salad Salads food photo"
+    },
+    "Grilled Tofu Salad": {
+      "image_url": "/images/menu-items/salads--grilled-tofu-salad.jpg",
+      "image_title": "Grilled Tofu Salad",
+      "source_page": "https://vifamagazine.ca/manger/recettes-sante/dossier/repas-rapides/",
+      "google_query": "Grilled Tofu Salad Salads food photo"
+    }
+  },
+  "Combos": {
+    "Student Combo — Aloo Tikki Burger": {
+      "image_url": "/images/menu-items/combos--student-combo-aloo-tikki-burger.jpg",
+      "image_title": "Aloo Tikki Combo Meal",
+      "source_page": "https://poptos.com/product-detail/aloo-tikki-combo-large",
+      "google_query": "Student Combo — Aloo Tikki Burger Combos food photo"
+    },
+    "Student Combo — Chicken Tikki Burger": {
+      "image_url": "/images/menu-items/combos--student-combo-chicken-tikki-burger.jpg",
+      "image_title": "Student Biryani Combo Meal",
+      "source_page": "https://order.studentbiryani.com.au/product/meal-02",
+      "google_query": "Student Combo — Chicken Tikki Burger Combos food photo"
+    },
+    "Grilld Combo — OG Grilld Veg Beemer Burger": {
+      "image_url": "/images/menu-items/combos--grilld-combo-og-grilld-veg-beemer-burger.jpg",
+      "image_title": "Casual Burger and Fries Meal",
+      "source_page": "https://grilld.com.au/menu",
+      "google_query": "Grilld Combo â€” OG Grilld Veg Beemer Burger Combos dish photo"
+    },
+    "Grilld Combo — OG Grilld Chicken Beemer Burger": {
+      "image_url": "/images/menu-items/combos--grilld-combo-og-grilld-chicken-beemer-burger.jpg",
+      "image_title": "GrillD Meal Spread",
+      "source_page": "https://www.optp.pk/product/grilled-chicken-combo",
+      "google_query": "Grilld Combo — OG Grilld Chicken Beemer Burger Combos food photo"
+    },
+    "Crunchy Combo — Chicken Crunchy Burger": {
+      "image_url": "/images/menu-items/combos--crunchy-combo-chicken-crunchy-burger.webp",
+      "image_title": "Mr. Crunchy Chicken Combo Meal",
+      "source_page": "https://www.talabat.com/qatar/restaurant/652962/go-crispy-restaurant-al-wakrah?aid=1758",
+      "google_query": "Crunchy Combo — Chicken Crunchy Burger Combos food photo"
+    },
+    "Crunchy Combo — Chicken Crunchy Burger + Wings": {
+      "image_url": "/images/menu-items/combos--crunchy-combo-chicken-crunchy-burger-wings.jpg",
+      "image_title": "BurgerMan Crunchy Combo Meal",
+      "source_page": "https://fillicafepk.com/product/deal-1/",
+      "google_query": "Crunchy Combo — Chicken Crunchy Burger + Wings Combos food photo"
+    }
+  },
+  "Omelettes": {
+    "French Omelette": {
+      "image_url": "/images/menu-items/omelettes--french-omelette.jpg",
+      "image_title": "Classic French Omelette",
+      "source_page": "https://www.notquitenigella.com/2025/09/21/french-omelette-recipe/",
+      "google_query": "French Omelette Omelettes dish photo"
+    },
+    "Mushroom Omelette": {
+      "image_url": "/images/menu-items/omelettes--mushroom-omelette.jpg",
+      "image_title": "Mushroom-Stuffed Omelette",
+      "source_page": "https://www.talabat.com/egypt/restaurant/506157/bells-maadi?aid=7595",
+      "google_query": "Mushroom Omelette Omelettes food photo"
+    }
+  },
+  "Garlic Breads": {
+    "Chilli Garlic Bread": {
+      "image_url": "/images/menu-items/garlic-breads--chilli-garlic-bread.jpg",
+      "image_title": "Chilli Cheese Garlic Bread with Dips",
+      "source_page": "https://www.swiggy.com/city/udaipur/ram-rasila-rasoi-hiran-magri-rest1212080",
+      "google_query": "Chilli Garlic Bread Garlic Breads dish photo"
+    },
+    "Cheese Garlic Bread": {
+      "image_url": "/images/menu-items/garlic-breads--cheese-garlic-bread.jpg",
+      "image_title": "Cheese Garlic Bread Appetizer",
+      "source_page": "https://www.zomato.com/bangalore/clean-slate-cafe-malleshwaram/order",
+      "google_query": "Cheese Garlic Bread Garlic Breads food photo"
+    },
+    "Korean Bun": {
+      "image_url": "/images/menu-items/garlic-breads--korean-bun.jpg",
+      "image_title": "Korean Cream Cheese Buns",
+      "source_page": "https://znews.vn/trung-ngam-tuong-va-3-mon-ngon-moi-noi-trong-mua-dich-post1116878.html",
+      "google_query": "Korean Bun Garlic Breads food photo"
+    }
+  },
+  "Desserts": {
+    "Chocolate Donut": {
+      "image_url": "/images/menu-items/desserts--chocolate-donut.jpg",
+      "image_title": "Chocolate-Glazed Sprinkle Donuts",
+      "source_page": "https://www.zomato.com/aurangabad/rozas-cafe-vedant-nagar",
+      "google_query": "Chocolate Donut Desserts food photo"
+    },
+    "Vanilla Donut": {
+      "image_url": "/images/menu-items/desserts--vanilla-donut.jpg",
+      "image_title": "Sugar-Coated Vanilla Donut",
+      "source_page": "https://www.everythingkitchens.com/nordic-ware-classic-donut-pan-30070.html",
+      "google_query": "Vanilla Donut Desserts food photo"
+    },
+    "Blueberry Dessert": {
+      "image_url": "/images/menu-items/desserts--blueberry-dessert.jpg",
+      "image_title": "Layered Blueberry Summer Dessert",
+      "source_page": "https://www.24sata.hr/lifestyle/ljetni-deserti-slojevi-kreme-voca-i-keksa-u-malim-casama-375763",
+      "google_query": "Blueberry Dessert Desserts food photo"
+    },
+    "Strawberry Dessert": {
+      "image_url": "/images/menu-items/desserts--strawberry-dessert.png",
+      "image_title": "Summer Strawberry Dessert Spread",
+      "source_page": "https://jurnalul.ro/timp-liber/culinar/top-5-deserturi-racoritoare-cu-capsuni-gustul-verii-in-fiecare-lingurita-1001690.html",
+      "google_query": "Strawberry Dessert Desserts food photo"
+    },
+    "Tiramisu Dessert": {
+      "image_url": "/images/menu-items/desserts--tiramisu-dessert.jpg",
+      "image_title": "Classic Tiramisu Dessert",
+      "source_page": "https://www.roastbkk.com/menu/seeall-1st-june/",
+      "google_query": "Tiramisu Dessert Desserts food photo"
+    },
+    "Pineapple Dessert": {
+      "image_url": "/images/menu-items/desserts--pineapple-dessert.jpg",
+      "image_title": "Pineapple Delight Dessert",
+      "source_page": "https://www.bosphorousrestaurant.com/gallery",
+      "google_query": "Pineapple Dessert Desserts food photo"
+    },
+    "Black Forest Dessert": {
+      "image_url": "/images/menu-items/desserts--black-forest-dessert.jpg",
+      "image_title": "Black Forest Dessert Cups",
+      "source_page": "https://aplateofhappiness.net/2023/06/11/black-forest-dessert-cups/",
+      "google_query": "Black Forest Dessert Desserts food photo"
+    },
+    "Brownie with Ice Cream": {
+      "image_url": "/images/menu-items/desserts--brownie-with-ice-cream.jpg",
+      "image_title": "Chocolate Brownie with Ice Cream",
+      "source_page": "https://www.zomato.com/bhubaneswar/oberai-bakers-cafe-lakshmi-sagar-bhubaneshwar",
+      "google_query": "Brownie with Ice Cream Desserts food photo"
+    }
+  },
+  "Coolers": {
+    "Mint Mojito": {
+      "image_url": "/images/menu-items/coolers--mint-mojito.jpg",
+      "image_title": "Mint Mojito Display",
+      "source_page": "https://www.pinterest.com/pin/777645060646193259/",
+      "google_query": "Mint Mojito Coolers food photo"
+    },
+    "Pink Lemonade": {
+      "image_url": "/images/menu-items/coolers--pink-lemonade.jpg",
+      "image_title": "Bojangles Small Pink Lemonade",
+      "source_page": "https://www.snapcalorie.com/nutrition/bojangles_small_pink_lemonade_nutrition.html",
+      "google_query": "Pink Lemonade Coolers food photo"
+    },
+    "Berry Fizz": {
+      "image_url": "/images/menu-items/coolers--berry-fizz.jpg",
+      "image_title": "Berry Fizz Summer Cocktail",
+      "source_page": "https://bo-bedre.no/mat/drinker/berry-fizz-en-fruktig-drink-med-sommerens-bar",
+      "google_query": "Berry Fizz Coolers food photo"
+    },
+    "Iced Cold Cricket": {
+      "image_url": "/images/menu-items/coolers--iced-cold-cricket.jpg",
+      "image_title": "Cricket-Themed Blue Cocktails",
+      "source_page": "https://www.indulgexpress.com/food/mumbai/2019/Jun/18/world-cup-special-from-cricket-themed-menus-to-offers-on-drinks-heres-whats-hot-in-mumbai-15799.html",
+      "google_query": "Iced Cold Cricket Coolers food photo"
+    },
+    "Green Apple": {
+      "image_url": "/images/menu-items/coolers--green-apple.png",
+      "image_title": "Green Apple Cooler Mocktail",
+      "source_page": "https://www.webstaurantstore.com/jones-green-apple-beverage-soda-syrup-3-gallon-bag-in-box/103BIBJNGAPL.html",
+      "google_query": "Green Apple Coolers dish photo"
+    },
+    "Black Currant": {
+      "image_url": "/images/menu-items/coolers--black-currant.jpg",
+      "image_title": "Refreshing Black Currant Soda",
+      "source_page": "https://www.snapcalorie.com/nutrition/black_currant_soda_nutrition.html",
+      "google_query": "Black Currant Coolers food photo"
+    },
+    "Peach Ice Tea": {
+      "image_url": "/images/menu-items/coolers--peach-ice-tea.jpg",
+      "image_title": "Peach Iced Tea Refreshment",
+      "source_page": "https://www.pinterest.com/pin/86905467797354232/",
+      "google_query": "Peach Ice Tea Coolers food photo"
+    },
+    "Lemon Ice Tea": {
+      "image_url": "/images/menu-items/coolers--lemon-ice-tea.jpg",
+      "image_title": "Iced Tea with Lemon Garnish",
+      "source_page": "https://www.walmart.com/ip/10311587",
+      "google_query": "Lemon Ice Tea Coolers food photo"
+    },
+    "Red Bull": {
+      "image_url": "/images/menu-items/coolers--red-bull.jpg",
+      "image_title": "Chilled Red Bull Summer Edition",
+      "source_page": "https://topgolf.com/us/las-vegas/",
+      "google_query": "Red Bull Coolers food photo"
+    },
+    "Lime Juice": {
+      "image_url": "/images/menu-items/coolers--lime-juice.jpg",
+      "image_title": "Refreshing Lime Juice",
+      "source_page": "https://www.swiggy.com/city/kottayam/shawarmix-thodupuzha-rest491740",
+      "google_query": "Lime Juice Coolers food photo"
+    },
+    "Coke (300 ML)": {
+      "image_url": "/images/menu-items/coolers--coke-300-ml.jpg",
+      "image_title": "Coca‑Cola Contour Glasses on Display",
+      "source_page": "https://www.swiggy.com/city/gurgaon/cold-drink-dish-restaurants",
+      "google_query": "Coke (300 ML) Coolers dish photo"
+    },
+    "Sprite (300 ML)": {
+      "image_url": "/images/menu-items/coolers--sprite-300-ml.webp",
+      "image_title": "Sprite 300ml Bottle",
+      "source_page": "https://food.bolt.eu/en/137-accra/p/62355-fried-rice-guys-east-legon/",
+      "google_query": "Sprite (300 ML) Coolers food photo"
+    }
+  },
+  "Shakes": {
+    "Choco Brownie Shake": {
+      "image_url": "/images/menu-items/shakes--choco-brownie-shake.jpg",
+      "image_title": "Decadent Chocolate Brownie Shake",
+      "source_page": "https://www.zomato.com/ncr/waffle-bae-knowledge-park-greater-noida/order",
+      "google_query": "Choco Brownie Shake Shakes food photo"
+    },
+    "Oreo Shake": {
+      "image_url": "/images/menu-items/shakes--oreo-shake.jpg",
+      "image_title": "Oreo Milkshake Delight",
+      "source_page": "https://www.swiggy.com/city/udaipur/aesthetic-shakes-and-ice-cream-panchwati-rest1002324",
+      "google_query": "Oreo Shake Shakes food photo"
+    },
+    "Kitkat Shake": {
+      "image_url": "/images/menu-items/shakes--kitkat-shake.jpg",
+      "image_title": "KitKat Chocolate Milkshake",
+      "source_page": "https://thesupremewaffle.com/menu",
+      "google_query": "Kitkat Shake Shakes food photo"
+    },
+    "Strawberry Shake": {
+      "image_url": "/images/menu-items/shakes--strawberry-shake.jpg",
+      "image_title": "Strawberry Milkshake Delight",
+      "source_page": "https://4doner.lk/menu",
+      "google_query": "Strawberry Shake Shakes dish photo"
+    }
+  },
+  "Blends": {
+    "Hot Lemon Tea": {
+      "image_url": "/images/menu-items/blends--hot-lemon-tea.png",
+      "image_title": "Steaming Lemon Tea in Ornate Metal Cup",
+      "source_page": "https://izekesillatok.hu/receptek/citromos-gyomberes-tea",
+      "google_query": "Hot Lemon Tea Blends food photo"
+    },
+    "Hot Coffee": {
+      "image_url": "/images/menu-items/blends--hot-coffee.jpg",
+      "image_title": "Coffee and Sandwich Pairing",
+      "source_page": "https://www.pinterest.com/pin/1082975041614858363/",
+      "google_query": "Hot Coffee Blends food photo"
+    },
+    "Hot Chocolate": {
+      "image_url": "/images/menu-items/blends--hot-chocolate.png",
+      "image_title": "The Cocoa Counter Hot Chocolate Blends",
+      "source_page": "https://www.thecocoacounter.co.uk/",
+      "google_query": "Hot Chocolate Blends food photo"
+    },
+    "Cold Coffee": {
+      "image_url": "/images/menu-items/blends--cold-coffee.jpg",
+      "image_title": "Artisanal Cold Coffee Bottles",
+      "source_page": "https://www.foodpanda.ph/restaurant/l1ic/breads-and-blends-alba-street",
+      "google_query": "Cold Coffee Blends food photo"
+    },
+    "Lime Soda": {
+      "image_url": "/images/menu-items/blends--lime-soda.jpg",
+      "image_title": "Green River Lime Soda Refreshment",
+      "source_page": "https://instacuppastore.com/blogs/main-page/nimbu-soda-recipe-fresh-lime-soda-better-than-any-stall",
+      "google_query": "Lime Soda Blends dish photo"
+    },
+    "Mint Lemonade": {
+      "image_url": "/images/menu-items/blends--mint-lemonade.jpg",
+      "image_title": "Blended Mint Lemonade at Cafe Lava",
+      "source_page": "https://x.com/foodienepal/status/908190284160401409",
+      "google_query": "Mint Lemonade Blends food photo"
+    }
+  },
+  "Mocktails": {
+    "Spicy Guava Mocktail": {
+      "image_url": "/images/menu-items/mocktails--spicy-guava-mocktail.jpg",
+      "image_title": "Spicy Guava Mocktail",
+      "source_page": "https://www.lemon8-app.com/%40maeyoubeblessed/7509219801856999979?region=us",
+      "google_query": "Spicy Guava Mocktail Mocktails dish photo"
+    },
+    "Spicy Pineapple": {
+      "image_url": "/images/menu-items/mocktails--spicy-pineapple.jpg",
+      "image_title": "Spicy Pineapple Jalapeño Mocktail",
+      "source_page": "https://www.ctcd.edu/sites/myctcd/discover/news.html?p=can-pineapple-juice-reduce-belly-fat-in-30-days-my-2026-real-life-results-numbers-and-what-actually-changed-698af507e7a1e",
+      "google_query": "Spicy Pineapple Mocktails food photo"
+    },
+    "Arizona Sunset": {
+      "image_url": "/images/menu-items/mocktails--arizona-sunset.jpg",
+      "image_title": "Arizona Sunset Mocktail",
+      "source_page": "https://lizoncall.com/arizona-sunset-mocktail-party-punch/",
+      "google_query": "Arizona Sunset Mocktails food photo"
+    },
+    "Green Apple Masala Fizz": {
+      "image_url": "/images/menu-items/mocktails--green-apple-masala-fizz.jpg",
+      "image_title": "Spiced Green Apple Fizz",
+      "source_page": "https://upsidedrinks.com/blogs/upside-drinks/spiced-apple-fizz",
+      "google_query": "Green Apple Masala Fizz Mocktails food photo"
+    },
+    "Blue Lady": {
+      "image_url": "/images/menu-items/mocktails--blue-lady.jpg",
+      "image_title": "Blue Lagoon Mocktails",
+      "source_page": "https://savortheflavour.com/blue-lagoon/",
+      "google_query": "Blue Lady Mocktails food photo"
+    }
+  },
+  "Boba Bubble Tea": {
+    "Cold Coffee Boba Bubble Tea": {
+      "image_url": "/images/menu-items/boba-bubble-tea--cold-coffee-boba-bubble-tea.jpg",
+      "image_title": "Coffee Milk Bubble Tea with Boba Pearls",
+      "source_page": "https://www.kosher.com/recipe/iced-coffee-2/",
+      "google_query": "Cold Coffee Boba Bubble Tea Boba Bubble Tea food photo"
+    },
+    "Matcha Boba Bubble Tea": {
+      "image_url": "/images/menu-items/boba-bubble-tea--matcha-boba-bubble-tea.jpg",
+      "image_title": "Iced Matcha Bubble Tea",
+      "source_page": "https://gofood.co.id/jakarta/restaurant/mr-boba-b56587a4-99a3-4500-b1dc-af2e29118aa7",
+      "google_query": "Matcha Boba Bubble Tea Boba Bubble Tea food photo"
+    },
+    "Taro Boba Bubble Tea": {
+      "image_url": "/images/menu-items/boba-bubble-tea--taro-boba-bubble-tea.png",
+      "image_title": "Iced Taro Bubble Tea with Boba",
+      "source_page": "https://www.cttfood.com/",
+      "google_query": "Taro Boba Bubble Tea Boba Bubble Tea food photo"
+    }
+  },
+  "Coffee": {
+    "Espresso": {
+      "image_url": "/images/menu-items/coffee--espresso.png",
+      "image_title": "Espresso and Beans",
+      "source_page": "https://www.drivencoffee.com/products/guatemala-antigua",
+      "google_query": "Espresso Coffee food photo"
+    },
+    "Cappuccino": {
+      "image_url": "/images/menu-items/coffee--cappuccino.jpg",
+      "image_title": "Cappuccino on Wooden Table",
+      "source_page": "https://www.greatfullgardens.com/menus/drinks",
+      "google_query": "Cappuccino Coffee dish photo"
+    },
+    "Americano": {
+      "image_url": "/images/menu-items/coffee--americano.jpg",
+      "image_title": "Cafe Americano Presentation",
+      "source_page": "https://www.cafepascale.com/product/cafe-americano/65",
+      "google_query": "Americano Coffee food photo"
+    },
+    "Cafe Latte": {
+      "image_url": "/images/menu-items/coffee--cafe-latte.jpg",
+      "image_title": "Latte and Cookies at 8th Day Cafe And Bakery",
+      "source_page": "https://mithaicana.com/products/cafe-latte",
+      "google_query": "Cafe Latte Coffee food photo"
+    },
+    "Cafe Mocha": {
+      "image_url": "/images/menu-items/coffee--cafe-mocha.jpg",
+      "image_title": "Café Mocha Latte",
+      "source_page": "https://www.huginamug.coffee/menu-373643.html",
+      "google_query": "Cafe Mocha Coffee food photo"
+    },
+    "Vanilla Cappuccino": {
+      "image_url": "/images/menu-items/coffee--vanilla-cappuccino.jpg",
+      "image_title": "Vanilla Syrup Cappuccino",
+      "source_page": "https://www.snapcalorie.com/nutrition/es/cappuccino_with_vanilla_syrup_nutrition.html",
+      "google_query": "Vanilla Cappuccino Coffee food photo"
+    },
+    "Vanilla Latte": {
+      "image_url": "/images/menu-items/coffee--vanilla-latte.jpg",
+      "image_title": "Vanilla Latte Presentation",
+      "source_page": "https://www.snapcalorie.com/nutrition/vanilla_latte_nutrition.html",
+      "google_query": "Vanilla Latte Coffee food photo"
+    },
+    "Irish Cappuccino": {
+      "image_url": "/images/menu-items/coffee--irish-cappuccino.jpg",
+      "image_title": "Irish Cappuccino Coffee Cocktail",
+      "source_page": "https://noplatelikehome.com/irish-cappuccino/",
+      "google_query": "Irish Cappuccino Coffee dish photo"
+    },
+    "Irish Latte": {
+      "image_url": "/images/menu-items/coffee--irish-latte.jpg",
+      "image_title": "Iced & Spiced Irish Latte",
+      "source_page": "https://www.nescafe.com/ro/cultura-cafelei/despre-cafea/tipuri-de-cani-de-cafea",
+      "google_query": "Irish Latte Coffee dish photo"
+    },
+    "Hazelnut Cappuccino": {
+      "image_url": "/images/menu-items/coffee--hazelnut-cappuccino.jpg",
+      "image_title": "Hazelnut Cappuccino Morning Ritual",
+      "source_page": "https://willowcreekcoffeecompany.com/blogs/willow-creek-coffee-chronicles/three-warm-cinnamon-hazelnut-coffee-recipes-nutty-sweetness-meets-spice?srsltid=AfmBOoqlG9AWT6JNJVhY0X9D9e7A2p2c4eHJbjPY8E6e7JHBLPkTYcu5",
+      "google_query": "Hazelnut Cappuccino Coffee dish photo"
+    },
+    "Hazelnut Latte": {
+      "image_url": "/images/menu-items/coffee--hazelnut-latte.jpg",
+      "image_title": "Hazelnut Latte with Nutty Topping",
+      "source_page": "https://www.snapcalorie.com/nutrition/hazelnut_latte_nutrition.html",
+      "google_query": "Hazelnut Latte Coffee food photo"
+    },
+    "Spanish Latte": {
+      "image_url": "/images/menu-items/coffee--spanish-latte.jpg",
+      "image_title": "Iced Spanish Latte on Wooden Board",
+      "source_page": "https://www.talabat.com/uae/the-corner-cafe-and-restaurant",
+      "google_query": "Spanish Latte Coffee food photo"
+    }
+  },
+  "Extras": {
+    "Water Bottle (500 ml)": {
+      "image_url": "/images/menu-items/extras--water-bottle-500-ml.webp",
+      "image_title": "Water Bottle and Pastries",
+      "source_page": "https://hungerstation.com/sa-ar/restaurant/khamis-mushayt/khamis-mushait/124572",
+      "google_query": "Water Bottle (500 ml) Extras food photo"
+    },
+    "Cheese Slice": {
+      "image_url": "/images/menu-items/extras--cheese-slice.jpg",
+      "image_title": "McDonald’s Processed Cheese Slices",
+      "source_page": "https://www.snapcalorie.com/nutrition/mcdonalds_cheese_slice_nutrition.html",
+      "google_query": "Cheese Slice Extras food photo"
+    },
+    "Egg": {
+      "image_url": "/images/menu-items/extras--egg.jpg",
+      "image_title": "Simple Herb-Garnished Fried Eggs",
+      "source_page": "https://order.toasttab.com/online/blackberry-market-naperville-192-west-gartner-road/item-iced-coffee_a815891e-0703-4c85-83b4-2905d7fec7ef",
+      "google_query": "Egg Extras food photo"
+    }
+  }
+}
